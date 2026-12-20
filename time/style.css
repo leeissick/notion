@@ -99,7 +99,7 @@ p, span {
 }
 
 #logo {
-	display: flex;
+	display: none;
 	justify-content: center;
 	align-items: center;
 	text-decoration: none;
