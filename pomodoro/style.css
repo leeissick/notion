@@ -1,6 +1,6 @@
 :root {
 	--main-bg-color: #fff;
-	--main-text-color: #f58f70;
+	--main-text-color: #1e3a5f;
 	--main-fill-color: #e2e2e2;
 	--main-border-color: #37352f;
 }
@@ -119,7 +119,7 @@ body {
 }
 
 #logo {
-	display: flex;
+	display: none;
 	justify-content: center;
 	align-items: center;
 	text-decoration: none;
